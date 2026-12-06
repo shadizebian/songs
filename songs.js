@@ -3,14 +3,13 @@
 // Put the audio files inside the "audio" folder beside this file.
 // Keep the quotation marks and commas as shown.
 const SONGS = [
-  { word: "Guess Song 1", audio: "66.mp4" },
-  { word: "Reveal Song 1", audio: "67.mp4" },
-  { word: "Guess Song 2", audio: "68.mp4" },
-  { word: "Reveal Song 2", audio: "69.mp4" },
-  { word: "Guess Song 3", audio: "70.mp4" },
-  { word: "Reveal Song 3", audio: "71.mp4" },
-  { word: "Guess Song 4", audio: "72.mp4" },
-  { word: "Reveal Song 4", audio: "73.mp4" },
-  { word: "Guess Song 5", audio: "74.mp4" },
-  { word: "Reveal Song 5", audio: "75.mp4" }
+  { word: "سواد", audio: "76.mp4" },
+  { word: "غمرات", audio: "77.mp4" },
+  { word: "صنارة", audio: "78.mp4" },
+  { word: "Guess Song 1", audio: "79.mp4" },
+  { word: "Reveal Song 1", audio: "80.mp4" },
+  { word: "Guess Song 2", audio: "81.mp4" },
+  { word: "Reveal Song 2", audio: "82.mp4" },
+  { word: "Guess Song 3", audio: "83.mp4" },
+  { word: "Reveal Song 3", audio: "84.mp4" }
 ];
