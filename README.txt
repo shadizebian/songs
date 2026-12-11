@@ -1,21 +1,5 @@
-GUESS THE SONG - SETUP
-
-1. Open songs.js in Notepad or another text editor.
-2. Replace the three example entries with your words and filenames:
-   { word: "HEART", audio: "heart.mp3" },
-   { word: "NIGHT", audio: "night.mp3" }
-3. Place the actual audio files in the audio folder.
-4. Double-click index.html to open the game in your browser.
-
-Folder layout:
-  song_word_game/
-    index.html
-    songs.js
-    audio/
-      heart.mp3
-      night.mp3
-
-The sample entries are placeholders. Add matching audio files or replace them.
-Audio playback begins only when Play Song is clicked.
-Next stops the previous audio and shows the next word.
-Shuffle randomizes the order and restarts the game.
+1. Create a Google Drive folder and share it with Anyone with the link (Viewer). Upload songs.json and all nine MP4 files directly into it. Verify downloads are allowed.
+2. In Google Cloud Console enable Google Drive API and create an API key. Restrict the key to Google Drive API and HTTP referrers https://shadizebian.github.io/* (or your actual hosting origin). Never use an unrestricted key.
+3. Copy the folder ID from its URL into config.js, and paste the restricted API key there.
+4. Upload index.html and config.js to the root of the GitHub Pages repository. songs.json belongs in Drive, not GitHub. Open the published site, not a local file.
+5. Test each song on your tablet. Drive quotas, permissions and unsupported codecs can still prevent playback. The API key is visible in browser code.
