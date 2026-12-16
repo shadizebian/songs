@@ -3,9 +3,9 @@
 // Put the audio files inside the "audio" folder beside this file.
 // Keep the quotation marks and commas as shown.
 const SONGS = [
-  { word: "غيّر", audio: "1.mp4" },
-  { word: "الصوم", audio: "2.mp4" },
-  { word: "خطفت", audio: "3.mp4" },
+  { word: "بوسة صلح", audio: "1.mp4" },
+  { word: "مهيوبة", audio: "2.mp4" },
+  { word: "رايح ولا جاش", audio: "3.mp4" },
   { word: "Guess Song 1", audio: "4.mp4" },
   { word: "Reveal Song 1", audio: "5.mp4" },
   { word: "Guess Song 2", audio: "6.mp4" },
